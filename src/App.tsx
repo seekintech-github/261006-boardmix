@@ -3,6 +3,7 @@ import {
   ReactFlow,
   Background,
   BackgroundVariant,
+  ConnectionMode,
   MiniMap,
   applyNodeChanges,
   applyEdgeChanges,
@@ -760,6 +761,7 @@ export default function App() {
                 onNodesChange={onNodesChange}
                 onEdgesChange={onEdgesChange}
                 onConnect={connect}
+                connectionMode={ConnectionMode.Loose}
                 onNodeDragStart={checkpoint}
                 onSelectionDragStart={checkpoint}
                 onPaneClick={() => setMenu(null)}

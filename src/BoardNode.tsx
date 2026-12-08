@@ -31,8 +31,8 @@ export function BoardNode({ id, data, selected }: NodeProps<BoardNodeType>) {
         maxHeight={2000}
         onResizeStart={checkpoint}
       />
-      <Handle id="left" type="target" position={Position.Left} />
-      <Handle id="top" type="target" position={Position.Top} />
+      <Handle id="left" type="source" position={Position.Left} />
+      <Handle id="top" type="source" position={Position.Top} />
       <div className="node-surface" />
       <div className="node-content">
         {editing ? (
